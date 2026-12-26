@@ -18,7 +18,7 @@ let lagret=null;
 try{if(!new URLSearchParams(location.search).has('logout'))lagret=sessionStorage.getItem(STORE)||localStorage.getItem(STORE)}catch{}
 if(lagret)document.documentElement.className='apner';
 // Nedlastingen starter her og ikke med <link rel="preload">: Safari lastet da arkivet ned to ganger.
-const hentApp=cache=>fetch('app.enc?v=c90bb461',{cache});
+const hentApp=cache=>fetch('app.enc?v=6101c822',{cache});
 let forsteHenting=hentApp('force-cache');
 forsteHenting.catch(()=>{});
 </script>
