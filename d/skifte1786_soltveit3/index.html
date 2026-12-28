@@ -1,13 +1,13 @@
 <!doctype html>
 <html lang="no">
 <meta charset="utf-8">
-<script>history.replaceState(null,'','../../?tab=arkiv&doc=dagen1928_nils_olai')</script>
+<script>history.replaceState(null,'','../../?tab=arkiv&doc=skifte1786_soltveit3')</script>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
 <title>Skårnes & Valaker · Privat familiearkiv</title>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Skårnes &amp; Valaker">
-<meta property="og:title" content="Dagen 1928 · Nils Olai Toft valgt til bispedømmemøtet">
+<meta property="og:title" content="Skifte 1786 · Jorden på Nore Soltveit deles">
 <meta property="og:description" content="Privat familiearkiv. Åpnes med familiepassordet.">
 <meta property="og:image" content="https://orjanskarnes.github.io/skarnes-valaker/media/kort.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -18,7 +18,7 @@ let lagret=null;
 try{if(!new URLSearchParams(location.search).has('logout'))lagret=sessionStorage.getItem(STORE)||localStorage.getItem(STORE)}catch{}
 if(lagret)document.documentElement.className='apner';
 // Nedlastingen starter her og ikke med <link rel="preload">: Safari lastet da arkivet ned to ganger.
-const hentApp=cache=>fetch('app.enc?v=c6ae0b73',{cache});
+const hentApp=cache=>fetch('app.enc?v=643e0c5e',{cache});
 let forsteHenting=hentApp('force-cache');
 forsteHenting.catch(()=>{});
 </script>
