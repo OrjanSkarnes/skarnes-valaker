@@ -17,7 +17,7 @@ let lagret=null;
 try{if(!new URLSearchParams(location.search).has('logout'))lagret=sessionStorage.getItem(STORE)||localStorage.getItem(STORE)}catch{}
 if(lagret)document.documentElement.className='apner';
 // Nedlastingen starter her og ikke med <link rel="preload">: Safari lastet da arkivet ned to ganger.
-const hentApp=cache=>fetch('app.enc?v=2394b75a',{cache});
+const hentApp=cache=>fetch('app.enc?v=3ad86924',{cache});
 let forsteHenting=hentApp('force-cache');
 forsteHenting.catch(()=>{});
 </script>
@@ -58,7 +58,7 @@ button:disabled{opacity:.65;cursor:wait}
   <p>Skriv inn familiepassordet for å åpne slektstreet og bildene.</p>
   <form id="f" onsubmit="return false">
     <div class="felt"><input id="pw" type="password" placeholder="Passord" aria-label="Familiepassordet" autocomplete="current-password" autocapitalize="none" spellcheck="false" required autofocus><button id="vis" type="button" aria-label="Vis passordet" aria-pressed="false">Vis</button></div>
-    <label><input id="husk" type="checkbox"><span>Husk passordet på denne enheten<small>Til du logger ut. Ellers må du skrive det igjen når fanen er lukket.</small></span></label>
+    <label><input id="husk" type="checkbox" checked><span>Husk passordet på denne enheten<small>Da slipper du å skrive det neste gang. Ta bort haken hvis andre bruker enheten.</small></span></label>
     <button id="btn" type="submit">Åpne arkivet</button>
   </form>
   <div id="err" role="status"></div>
@@ -119,7 +119,7 @@ async function unlock(pw,silent){
         silent=false;
         feil('Det lagrede passordet virker ikke lenger. Skriv inn familiepassordet på nytt.');
         document.getElementById('pw').focus();
-      }else feil('Feil passord. Prøv igjen.');
+      }else feil('Feil passord. Sjekk store og små bokstaver, og æ, ø og å. Du kan prøve så mange ganger du vil.');
       return;
     }
     let html=await gunzip(new Uint8Array(plain));
