@@ -7,7 +7,7 @@
 <title>Skårnes & Valaker · Privat familiearkiv</title>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Skårnes &amp; Valaker">
-<meta property="og:title" content="Kirkebok 1760 · Siri fra Soltveit blir forlovet">
+<meta property="og:title" content="Kirkebok 1760 · Mons fra Sæbdal er fadder på Nore Lie">
 <meta property="og:description" content="Privat familiearkiv. Åpnes med familiepassordet.">
 <meta property="og:image" content="https://orjanskarnes.github.io/skarnes-valaker/media/kort.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -18,7 +18,7 @@ let lagret=null;
 try{if(!new URLSearchParams(location.search).has('logout'))lagret=sessionStorage.getItem(STORE)||localStorage.getItem(STORE)}catch{}
 if(lagret)document.documentElement.className='apner';
 // Nedlastingen starter her og ikke med <link rel="preload">: Safari lastet da arkivet ned to ganger.
-const hentApp=cache=>fetch('app.enc?v=3961707b',{cache});
+const hentApp=cache=>fetch('app.enc?v=04c0538e',{cache});
 let forsteHenting=hentApp('force-cache');
 forsteHenting.catch(()=>{});
 </script>
