@@ -7,7 +7,7 @@
 <title>Skårnes & Valaker · Privat familiearkiv</title>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Skårnes &amp; Valaker">
-<meta property="og:title" content="Manntall 1664 · Nils, 30 år, på Ulvedal">
+<meta property="og:title" content="Manntallet 1664 · Laurits, 17 år, hos faren på Roset">
 <meta property="og:description" content="Privat familiearkiv. Åpnes med familiepassordet.">
 <meta property="og:image" content="https://orjanskarnes.github.io/skarnes-valaker/media/kort.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -18,7 +18,7 @@ let lagret=null;
 try{if(!new URLSearchParams(location.search).has('logout'))lagret=sessionStorage.getItem(STORE)||localStorage.getItem(STORE)}catch{}
 if(lagret)document.documentElement.className='apner';
 // Nedlastingen starter her og ikke med <link rel="preload">: Safari lastet da arkivet ned to ganger.
-const hentApp=cache=>fetch('app.enc?v=f64a7165',{cache});
+const hentApp=cache=>fetch('app.enc?v=be56432b',{cache});
 let forsteHenting=hentApp('force-cache');
 forsteHenting.catch(()=>{});
 </script>
